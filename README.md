@@ -34,6 +34,8 @@ At Mach 2.2–3.6, impinging oblique shocks separate near-wall turbulent boundar
 * **Sub-Skin Damping:** Sparse Fe-SMA damping ribs active within the `<= 900 K` envelope, gracefully de-rating at high-Mach regimes (`M = 3.2–3.6`).
 * **Propulsion Handoff:** Station 1–8 1D Brayton/ram-cycle deck with afterburner reheat and Mach-scheduled variable bypass (`alpha = 0.20–0.45`), plus dry-cruise variable-bypass sweeps at Mach 2.8.
 
+![SWBLI Mitigation Architecture](assets/swbli_mitigation_architecture.png)
+
 ---
 
 ## Iterative Verification Summary (V1–V10)
