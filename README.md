@@ -1,5 +1,15 @@
 # Supersonic Inlet SWBLI Mitigation PoC (`supersonic-inlet-swbli-mitigation-poc`)
 
+[![Status](https://img.shields.io/badge/status-CLOSE__VERIFIED__IN__SILICO-blue)](#iterative-verification-summary-v1-v10)
+[![Scope](https://img.shields.io/badge/validation-reduced__order%20in--silico-orange)](#pre-publication--scope-notice)
+[![Regime](https://img.shields.io/badge/Mach-2.2--3.6-informational)](#architecture-overview)
+[![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)](#repository-structure)
+[![Markdown](https://img.shields.io/badge/markdown-plain%20GitHub%20(no%20MathJax)-lightgrey)](#references-credentials--attribution)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6913--096X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0004-6913-096X)
+[![GitHub](https://img.shields.io/badge/GitHub-Abhishek1033ubuntu-181717?logo=github&logoColor=white)](https://github.com/Abhishek1033ubuntu)
+[![PayPal](https://img.shields.io/badge/PayPal-Abhishek1033ubuntu-00457C?logo=paypal&logoColor=white)](https://www.paypal.me/Abhishek1033ubuntu)  
+
+
 > **Pre-Publication & Scope Notice:** This repository documents an independent, AI-assisted **reduced-order in-silico proof-of-concept** (V1–V10) coupled to a 1D Brayton/ram-cycle deck. It is **not** a substitute for 3D RANS/LES CFD, coupled CHT, wind-tunnel testing, or airworthiness certification. Numerical code generation and mathematical formulations were developed in collaboration with **Google Gemini**.
 
 ---
