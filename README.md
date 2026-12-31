@@ -8,6 +8,7 @@
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6913--096X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0004-6913-096X)
 [![GitHub](https://img.shields.io/badge/GitHub-Abhishek1033ubuntu-181717?logo=github&logoColor=white)](https://github.com/Abhishek1033ubuntu)
 [![PayPal](https://img.shields.io/badge/PayPal-Abhishek1033ubuntu-00457C?logo=paypal&logoColor=white)](https://www.paypal.me/Abhishek1033ubuntu)  
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25840418-blue?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25840418)  
 
 
 > **Pre-Publication & Scope Notice:** This repository documents an independent, AI-assisted **reduced-order in-silico proof-of-concept** (V1–V10) coupled to a 1D Brayton/ram-cycle deck. It is **not** a substitute for 3D RANS/LES CFD, coupled CHT, wind-tunnel testing, or airworthiness certification. Numerical code generation and mathematical formulations were developed in collaboration with **Google Gemini**.
