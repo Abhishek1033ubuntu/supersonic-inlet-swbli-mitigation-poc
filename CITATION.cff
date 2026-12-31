@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software or proof-of-concept dataset, please cite it using the metadata below."
+title: "Supersonic Inlet SWBLI Mitigation PoC (supersonic-inlet-swbli-mitigation-poc)"
+type: software
+version: 1.0.0-poc
+date-released: "2026-12-31"
+license: MIT
+authors:
+  - family-names: Singh
+    given-names: Abhishek
+    orcid: "https://orcid.org/0009-0004-6913-096X"
+repository-code: "https://github.com/Abhishek1033ubuntu/supersonic-inlet-swbli-mitigation-poc"
+abstract: >-
+  Independent, AI-assisted reduced-order in-silico proof-of-concept (V1-V10)
+  for supersonic inlet Shock-Wave/Boundary-Layer Interaction (SWBLI) unsteadiness
+  mitigation, coupled to a 1D Brayton/ram-cycle propulsion handoff deck.
+keywords:
+  - SWBLI
+  - supersonic inlet
+  - reduced-order model
+  - multi-physics
+  - in-silico PoC
