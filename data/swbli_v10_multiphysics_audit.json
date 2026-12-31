@@ -1,0 +1,41 @@
+[
+  {
+    "case": "Mach 2.8 Cruise",
+    "dx_s_pct": -14.18419354974243,
+    "dmount_pct": -29.89176229802334,
+    "dbuzz_pct": 2.024345313660439,
+    "T_subskin_K": 851.7797250300283,
+    "sma_active": true,
+    "sigma_joint_MPa": 7.52261736323062,
+    "joint_cap_MPa": 260.0,
+    "joint_margin_pct": 97.1066856295267,
+    "total_loss_pct": 4.929992,
+    "rigid_joint_margin_pct": 99.99987485372985
+  },
+  {
+    "case": "Mach 3.2 +25K Bias",
+    "dx_s_pct": -21.274508709132046,
+    "dmount_pct": -25.78100362762737,
+    "dbuzz_pct": -7.275991079872465,
+    "T_subskin_K": 1028.7797250300282,
+    "sma_active": false,
+    "sigma_joint_MPa": 7.257114135815819,
+    "joint_cap_MPa": 260.0,
+    "joint_margin_pct": 97.20880225545545,
+    "total_loss_pct": 5.952872000000001,
+    "rigid_joint_margin_pct": 99.99977192069696
+  },
+  {
+    "case": "Mach 3.6 +50K Bias",
+    "dx_s_pct": -25.53850471990575,
+    "dmount_pct": -22.935383701719232,
+    "dbuzz_pct": -13.032352042928903,
+    "T_subskin_K": 1173.7797250300282,
+    "sma_active": false,
+    "sigma_joint_MPa": 6.308569800005257,
+    "joint_cap_MPa": 260.0,
+    "joint_margin_pct": 97.57362699999798,
+    "total_loss_pct": 6.19436,
+    "rigid_joint_margin_pct": 99.99963208010847
+  }
+]

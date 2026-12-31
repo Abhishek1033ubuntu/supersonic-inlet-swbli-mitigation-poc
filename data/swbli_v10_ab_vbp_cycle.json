@@ -1,0 +1,80 @@
+[
+  {
+    "regime": "M2.8 Rigid (AB+VBP 0.20)",
+    "Mach": 2.8,
+    "bypass_alpha": 0.2,
+    "loss_pct": 0.0,
+    "pi_d": 0.72,
+    "P_t7_kPa": 362.0,
+    "T_t6_K": 1285.2,
+    "V_e_ms": 1684.2,
+    "spec_thrust_N_per_kgs": 900.6,
+    "tsfc_mg_Ns": 58.5,
+    "mass_adj_thrust": 900.6
+  },
+  {
+    "regime": "M2.8 V10 Cooled (AB+VBP 0.20)",
+    "Mach": 2.8,
+    "bypass_alpha": 0.2,
+    "loss_pct": 4.93,
+    "pi_d": 0.6845,
+    "P_t7_kPa": 344.2,
+    "T_t6_K": 1285.2,
+    "V_e_ms": 1676.4,
+    "spec_thrust_N_per_kgs": 892.6,
+    "tsfc_mg_Ns": 59.0,
+    "mass_adj_thrust": 868.9
+  },
+  {
+    "regime": "M3.2 Rigid (AB+VBP 0.35)",
+    "Mach": 3.2,
+    "bypass_alpha": 0.35,
+    "loss_pct": 0.0,
+    "pi_d": 0.62,
+    "P_t7_kPa": 442.0,
+    "T_t6_K": 1207.1,
+    "V_e_ms": 1713.8,
+    "spec_thrust_N_per_kgs": 802.7,
+    "tsfc_mg_Ns": 61.3,
+    "mass_adj_thrust": 802.7
+  },
+  {
+    "regime": "M3.2 V10 Cooled (AB+VBP 0.35)",
+    "Mach": 3.2,
+    "bypass_alpha": 0.35,
+    "loss_pct": 5.95,
+    "pi_d": 0.5831,
+    "P_t7_kPa": 415.7,
+    "T_t6_K": 1207.1,
+    "V_e_ms": 1704.9,
+    "spec_thrust_N_per_kgs": 793.7,
+    "tsfc_mg_Ns": 62.0,
+    "mass_adj_thrust": 772.6
+  },
+  {
+    "regime": "M3.6 Rigid (AB+VBP 0.45)",
+    "Mach": 3.6,
+    "bypass_alpha": 0.45,
+    "loss_pct": 0.0,
+    "pi_d": 0.52,
+    "P_t7_kPa": 561.4,
+    "T_t6_K": 1203.1,
+    "V_e_ms": 1746.6,
+    "spec_thrust_N_per_kgs": 711.4,
+    "tsfc_mg_Ns": 63.9,
+    "mass_adj_thrust": 711.4
+  },
+  {
+    "regime": "M3.6 V10 Cooled (AB+VBP 0.45)",
+    "Mach": 3.6,
+    "bypass_alpha": 0.45,
+    "loss_pct": 6.19,
+    "pi_d": 0.4878,
+    "P_t7_kPa": 526.6,
+    "T_t6_K": 1203.1,
+    "V_e_ms": 1738.1,
+    "spec_thrust_N_per_kgs": 702.7,
+    "tsfc_mg_Ns": 64.7,
+    "mass_adj_thrust": 684.0
+  }
+]

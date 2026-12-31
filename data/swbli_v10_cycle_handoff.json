@@ -1,0 +1,71 @@
+{
+  "buzz_audit": {
+    "f_buzz_hz": 75.89285714285715,
+    "T_sub_K": 851.7797250300283,
+    "power_transfer_delta_pct": 45.2384928794151,
+    "rms_prod_delta_pct": 2.024345313660439,
+    "buzz_band_energy_delta_pct": -25.994780618665565
+  },
+  "cycle_deck": [
+    {
+      "regime": "M2.8 Rigid Base",
+      "Mach": 2.8,
+      "loss_pct": 0.0,
+      "pi_d": 0.72,
+      "P_t2_kPa": 488.5,
+      "spec_thrust_N_per_kgs": -841.9,
+      "tsfc_mg_Ns": 15521.13,
+      "mass_adj_thrust": -841.9
+    },
+    {
+      "regime": "M2.8 V10 Zone-Cooled",
+      "Mach": 2.8,
+      "loss_pct": 4.93,
+      "pi_d": 0.6845,
+      "P_t2_kPa": 464.4,
+      "spec_thrust_N_per_kgs": -841.9,
+      "tsfc_mg_Ns": 15521.13,
+      "mass_adj_thrust": -819.5
+    },
+    {
+      "regime": "M3.2 Rigid Base",
+      "Mach": 3.2,
+      "loss_pct": 0.0,
+      "pi_d": 0.62,
+      "P_t2_kPa": 766.3,
+      "spec_thrust_N_per_kgs": -962.2,
+      "tsfc_mg_Ns": 11103.26,
+      "mass_adj_thrust": -962.2
+    },
+    {
+      "regime": "M3.2 V10 Zone-Cooled",
+      "Mach": 3.2,
+      "loss_pct": 5.95,
+      "pi_d": 0.5831,
+      "P_t2_kPa": 720.7,
+      "spec_thrust_N_per_kgs": -962.2,
+      "tsfc_mg_Ns": 11103.26,
+      "mass_adj_thrust": -936.6
+    },
+    {
+      "regime": "M3.6 Rigid Base",
+      "Mach": 3.6,
+      "loss_pct": 0.0,
+      "pi_d": 0.52,
+      "P_t2_kPa": 1141.9,
+      "spec_thrust_N_per_kgs": -1082.4,
+      "tsfc_mg_Ns": 6096.34,
+      "mass_adj_thrust": -1082.4
+    },
+    {
+      "regime": "M3.6 V10 Zone-Cooled",
+      "Mach": 3.6,
+      "loss_pct": 6.19,
+      "pi_d": 0.4878,
+      "P_t2_kPa": 1071.2,
+      "spec_thrust_N_per_kgs": -1082.4,
+      "tsfc_mg_Ns": 6096.34,
+      "mass_adj_thrust": -1053.7
+    }
+  ]
+}
