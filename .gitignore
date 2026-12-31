@@ -1,0 +1,22 @@
+  # Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environments & notebooks
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Local scratch / temporary exports
+*.tmp
+*.log
